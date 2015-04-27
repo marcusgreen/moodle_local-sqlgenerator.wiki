@@ -10,14 +10,17 @@ to core moodle to improve documentation and to make it easier for me to generate
 To start with I have identified missing relationships between the tables course and course_sections and course and course_modules. These could be added to the file 
 lib\db\install.xml
 As text at the end of the course_module definition,course_section,course_completion definitions and course_completion_aggr_methd as follows.
-``
-<KEY NAME="course_modules_course_id" TYPE="foreign" FIELDS="course" REFTABLE="course" REFFIELDS="id" COMMENT=""/>
-<KEY NAME="course_section_course_id" TYPE="foreign" FIELDS="course" REFTABLE="course" REFFIELDS="id" COMMENT=""/>
-<KEY NAME="course_completion_course_id" TYPE="foreign" FIELDS="course" REFTABLE="course" REFFIELDS="id" COMMENT=""/>
-<KEY NAME="course_completion_aggr_metd_course_id" TYPE="foreign" FIELDS="course" REFTABLE="course" REFFIELDS="id" COMMENT=""/>
+
+
+&lt;KEY NAME=&quot;course_modules_course_id&quot; TYPE=&quot;foreign&quot; FIELDS=&quot;course&quot; REFTABLE=&quot;course&quot; REFFIELDS=&quot;id&quot; COMMENT=&quot;&quot;/&gt;
+&lt;KEY NAME=&quot;course_section_course_id&quot; TYPE=&quot;foreign&quot; FIELDS=&quot;course&quot; REFTABLE=&quot;course&quot; REFFIELDS=&quot;id&quot; COMMENT=&quot;&quot;/&gt;
+&lt;KEY NAME=&quot;course_completion_course_id&quot; TYPE=&quot;foreign&quot; FIELDS=&quot;course&quot; REFTABLE=&quot;course&quot; REFFIELDS=&quot;id&quot; COMMENT=&quot;&quot;/&gt;
+&lt;KEY NAME=&quot;course_completion_aggr_metd_course_id&quot; TYPE=&quot;foreign&quot; FIELDS=&quot;course&quot; REFTABLE=&quot;course&quot; REFFIELDS=&quot;id&quot; COMMENT=&quot;&quot;/&gt;
 The repository tables appear to be missing links
 repository_instance_config looks like it needs
-<KEY NAME="repository_instance_config_repositoryid" TYPE="foreign" FIELDS="instanceid" REFTABLE="repository_instances" REFFIELDS="id" COMMENT=""/>
+&lt;KEY NAME=&quot;repository_instance_config_repositoryid&quot; TYPE=&quot;foreign&quot; FIELDS=&quot;instanceid&quot; REFTABLE=&quot;repository_instances&quot; REFFIELDS=&quot;id&quot; COMMENT=&quot;&quot;/&gt;
+
+
 This links with 
 https://tracker.moodle.org/browse/MDL-30799
 Which is about turning on referantial integrity for developers
