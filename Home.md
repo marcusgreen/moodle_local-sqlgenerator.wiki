@@ -10,6 +10,7 @@ to core moodle to improve documentation and to make it easier for me to generate
 To start with I have identified missing relationships between the tables course and course_sections and course and course_modules. These could be added to the file 
 lib\db\install.xml
 As text at the end of the course_module definition,course_section,course_completion definitions and course_completion_aggr_methd as follows.
+``
 <KEY NAME="course_modules_course_id" TYPE="foreign" FIELDS="course" REFTABLE="course" REFFIELDS="id" COMMENT=""/>
 <KEY NAME="course_section_course_id" TYPE="foreign" FIELDS="course" REFTABLE="course" REFFIELDS="id" COMMENT=""/>
 <KEY NAME="course_completion_course_id" TYPE="foreign" FIELDS="course" REFTABLE="course" REFFIELDS="id" COMMENT=""/>
