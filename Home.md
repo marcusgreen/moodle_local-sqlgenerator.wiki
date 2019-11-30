@@ -14,6 +14,7 @@ Click the Generate button, and wait for the process to complete. Check the local
 ### Appendix
 
 MySQL Workbench
+
 https://www.mysql.com/products/workbench/
 
 ### Schemaspy
