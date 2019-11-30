@@ -11,6 +11,15 @@ http://yourmoodledomain/local/sqlgenerator/
 Click the Generate button, and wait for the process to complete. Check the local\sqlgenerator\output folder for a new file called create_tables.sql.
 
 
+### Appendix
+
+MySQL Workbench
+https://www.mysql.com/products/workbench/
+
+### Schemaspy
+
+http://schemaspy.org/
+
 Copy from 
 https://tracker.moodle.org/browse/MDL-49795
 
