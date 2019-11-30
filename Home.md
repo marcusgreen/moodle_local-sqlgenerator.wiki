@@ -3,6 +3,13 @@
 
 This Moodle local plugin iterates all install.xml files and converts the xml into sql DDL statements that can be used to create Moodle tables. When core Moodle does this it discards Foreign Key (FK) relationships and field comments. This plugin keeps the FK relationships and it includes a small core modification to sql_generator.php so that field comments are preserved.
 
+### Instructions
+
+Install as per a standard plugin. You may want to do this with a Moodle install with no table prefix so the tables start with the name rather than mdl_.  Login to your Moodle instance and go to 
+http://yourmoodledomain/local/sqlgenerator/
+
+Click the Generate button, and wait for the process to complete. Check the local\sqlgenerator\output folder for a new file called create_tables.sql.
+
 
 Copy from 
 https://tracker.moodle.org/browse/MDL-49795
