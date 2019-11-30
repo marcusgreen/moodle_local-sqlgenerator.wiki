@@ -1,5 +1,5 @@
 
-** Description
+## Description
 
 This Moodle local plugin iterates all install.xml files and converts the xml into sql DDL statements that can be used to create Moodle tables. When core Moodle does this it discards Foreign Key (FK) relationships and field comments. This plugin keeps the FK relationships and it includes a small core modification to sql_generator.php so that field comments are preserved.
 
