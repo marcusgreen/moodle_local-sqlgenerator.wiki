@@ -1,7 +1,7 @@
 ## Moodle SQL Generator
 
 ### Why it is necessary
-The Moodle install process discards Foreign Key (FK) relationships and field comments. I believe this is a legacy from the early days of Moodle when the main database was MySQL which at the time did not support enforcing PK/FK relationships. 
+The Moodle install process discards Foreign Key (FK) relationships and field comments. I believe this is a legacy from the early days of Moodle when the main database was MySQL with ISAM tables which did not support enforcing PK/FK relationships. 
 
 ### Limitations
 This Local plugin was created purely to allow me to create database documentation and diagrams, it requires expert knowledge.  If you want support with it you can approach my employers Titus Learning http://www.tituslearning.com
