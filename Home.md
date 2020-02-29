@@ -12,6 +12,7 @@ The plugin iterates all install.xml files and converts the xml into sql DDL stat
 This output SQL plugin keeps the PK/FK relationships and it includes a small core modification to sql_generator.php so that field comments are preserved. The output SQL can be used to create a Moodle install with FK's in place by adding the following setting to the start of the SQL create tables script.
 
 SET FOREIGN_KEY_CHECKS=0;
+
 If you don't do this the script will not go to completion because it will try to set up relationships on tables that do not exist yet.
 
 The output can be used with tools that reverse engineer database documentation. Two free tools that do this are Mysql Workbench and schemaspy.  
@@ -23,8 +24,6 @@ http://yourmoodledomain/local/sqlgenerator/
 
 Click the Generate button, and wait for the process to complete. Check the local\sqlgenerator\output folder for a new file called create_tables.sql.
 
-###Import tables to MySQL
-The sql will not 
 
 
 ### Appendix
