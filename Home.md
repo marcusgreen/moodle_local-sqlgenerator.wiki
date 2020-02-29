@@ -1,11 +1,14 @@
 ## Moodle SQL Generator
 
-This Moodle Local plugin was created purely to allow me to create database documentation and diagrams.  If you want support with it you can approach my employers Titus Learning http://www.tituslearning.com
+### Why it is necessary
+The Moodle install process discards Foreign Key (FK) relationships and field comments. I believe this is a legacy from the early days of Moodle when the main database was MySQL which at the time did not support enforcing PK/FK relationships. 
+
+This Moodle Local plugin was created purely to allow me to create database documentation and diagrams, it requires expert knowledge.  If you want support with it you can approach my employers Titus Learning http://www.tituslearning.com
 
 
-The plugin iterates all install.xml files and converts the xml into sql DDL statements that can be used to create Moodle tables. When core Moodle does this it discards Foreign Key (FK) relationships and field comments. I believe this is a legacy from the early days of Moodle when the main database was MySQL which at the time did not support enforcing PK/FK relationships. 
+The plugin iterates all install.xml files and converts the xml into sql DDL statements that can be used to create Moodle tables. It could be used to generate SQL for individual plugins.
 
-This output QL plugin keeps the PK/FK relationships and it includes a small core modification to sql_generator.php so that field comments are preserved. The output SQL can be used to create a Moodle install with FK's in place by adding the following setting to the start of the SQL create tables script.
+This output SQL plugin keeps the PK/FK relationships and it includes a small core modification to sql_generator.php so that field comments are preserved. The output SQL can be used to create a Moodle install with FK's in place by adding the following setting to the start of the SQL create tables script.
 
 SET FOREIGN_KEY_CHECKS=0;
 If you don't do this the script will not go to completion because it will try to set up relationships on tables that do not exist yet.
