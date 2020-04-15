@@ -65,4 +65,6 @@ repository_instance_config looks like it needs
 
 This links with 
 https://tracker.moodle.org/browse/MDL-30799
-Which is about turning on referantial integrity for developers
+Which is about turning on referential integrity for developers
+
+https://docs.moodle.org/dev/Database
