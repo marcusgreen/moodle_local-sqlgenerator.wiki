@@ -53,7 +53,7 @@ To start with I have identified missing relationships between the tables course 
 lib\db\install.xml
 As text at the end of the course_module definition,course_section,course_completion definitions and course_completion_aggr_methd as follows.
 
-
+`
 &lt;KEY NAME=&quot;course_modules_course_id&quot; TYPE=&quot;foreign&quot; FIELDS=&quot;course&quot; REFTABLE=&quot;course&quot; REFFIELDS=&quot;id&quot; COMMENT=&quot;&quot;/&gt;
 &lt;KEY NAME=&quot;course_section_course_id&quot; TYPE=&quot;foreign&quot; FIELDS=&quot;course&quot; REFTABLE=&quot;course&quot; REFFIELDS=&quot;id&quot; COMMENT=&quot;&quot;/&gt;
 &lt;KEY NAME=&quot;course_completion_course_id&quot; TYPE=&quot;foreign&quot; FIELDS=&quot;course&quot; REFTABLE=&quot;course&quot; REFFIELDS=&quot;id&quot; COMMENT=&quot;&quot;/&gt;
