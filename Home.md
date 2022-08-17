@@ -22,6 +22,8 @@ The output can be used with tools that reverse engineer database documentation. 
 Install as per a standard plugin. You may want to do this with a Moodle install with no table prefix so the tables start with the name rather than mdl_.  Login to your Moodle instance and go to 
 http://yourmoodledomain/local/sqlgenerator/
 
+https://github.com/marcusgreen/moodle_local-sqlgenerator/blob/master/docs/images/sqlgenerator_form.png
+
 Click the Generate button, and wait for the process to complete. Check the local\sqlgenerator\output folder for a new file called create_tables.sql.
 
 
