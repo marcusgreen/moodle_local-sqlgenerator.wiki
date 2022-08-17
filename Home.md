@@ -23,9 +23,20 @@ Install as per a standard plugin. You may want to do this with a Moodle install 
 http://yourmoodledomain/local/sqlgenerator/
 
 ![Main Form](https://github.com/marcusgreen/moodle_local-sqlgenerator/blob/master/docs/images/sqlgenerator_form.png)
+
+The database name is the current database with _erd added to it.
+
 Click the Generate button, and wait for the process to complete. Check the local\sqlgenerator\output folder for a new file called create_tables.sql.
 
+The file has the following added at the top before the create tables code.
 
+```
+CREATE DATABASE  mdl40_erd_erd;
+ALTER DATABASE mdl40_erd DEFAULT CHARACTER SET utf8 COLLATE utf8_unicode_ci;
+USE mdl40_erd;
+SET FOREIGN_KEY_CHECKS=0;
+;
+```
 
 ### Appendix
 
