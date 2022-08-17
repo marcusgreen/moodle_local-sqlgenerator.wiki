@@ -24,7 +24,7 @@ http://yourmoodledomain/local/sqlgenerator/
 
 ![Main Form](https://github.com/marcusgreen/moodle_local-sqlgenerator/blob/master/docs/images/sqlgenerator_form.png)
 
-The database name is the current database with _erd added to it.
+The default database name is the current database with _erd added to it.
 
 Click the Generate button, and wait for the process to complete. Check the local\sqlgenerator\output folder for a new file called create_tables.sql.
 
